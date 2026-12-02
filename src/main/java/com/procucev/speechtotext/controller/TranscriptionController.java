@@ -15,7 +15,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/transcriptions")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://speech-to-text-frontend-2k02.onrender.com"
+})
 public class TranscriptionController {
 
     private final TranscriptionService transcriptionService;
